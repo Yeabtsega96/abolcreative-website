@@ -7,7 +7,9 @@ const FAQCard = ({ question, answer }) => {
   const [questionCardOpen, setQuestionCardOpen] = useState(false);
 
   return (
-    <article className="card">
+    <article 
+      onClick={() => setQuestionCardOpen(!questionCardOpen)}
+      className="card">
       <h3 className="question">{question}</h3>
 
       <p className={`answer ${questionCardOpen ? "" : "hidden"}`}>
