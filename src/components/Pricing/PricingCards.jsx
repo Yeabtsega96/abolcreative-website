@@ -5,7 +5,7 @@ import "./pricing.css";
 const plans = [
   {
     type: "Starter",
-    price: "8,990",
+    price: "10,990",
     description: "Perfect for small businesses just getting started online",
     features: [
       "Up to 5 pages",

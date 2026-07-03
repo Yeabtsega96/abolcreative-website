@@ -938,6 +938,25 @@ a {
   font-size: 1rem;
 }
 
+.footer .credit-title {
+  font-size: .85rem;
+  color: #bfbfbf;
+}
+
+.footer .agency-name {
+  font-size: .95rem;
+  color: var(--Accent);
+}
+
+.footer .developer-name {
+  font-size: .82rem;
+  color: var(--Accent);
+}
+
+.footer .credit-line {
+  font-size: 1rem;
+  text-align: center;
+}
 /* ==================================================
    GET STARTED CTA
 ================================================== */

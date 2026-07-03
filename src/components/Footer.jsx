@@ -90,8 +90,29 @@ const Footer = () => {
           </div>
 
           <div className="development">
-            <span>Developed by Abol Creative</span>
-            <span>Developer: Yeabtsega Matewos</span>
+            <p className="credit-line">
+            Designed &amp; developed by{" "}
+            <a
+              href="https://abrocreative-website.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="agency-name"
+            >
+              Abol Creative
+            </a>
+          </p>
+
+          <p className="credit-line">
+            Lead Developer •{" "}
+            <a
+              href="https://abrocreative-website.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="developer-name"
+            >
+              Yeabtsega Matewos
+            </a>
+          </p>
           </div>
         </div>
       </div>
