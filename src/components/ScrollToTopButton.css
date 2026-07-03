@@ -1,0 +1,19 @@
+.scroll-top {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 50%;
+  background-color: var(--secondary-color);
+  color: var(--bg-whiteoff);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+
+  transition: all 0.3s ease;
+}

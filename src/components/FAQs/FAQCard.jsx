@@ -1,17 +1,26 @@
+import { useState } from "react";
 import "./style/faqs.css";
 
+import { FaChevronDown, FaChevronUp } from "react-icons/fa";
+
 const FAQCard = ({ question, answer }) => {
+  const [questionCardOpen, setQuestionCardOpen] = useState(false);
+
   return (
     <article className="card">
+      <h3 className="question">{question}</h3>
 
-      <h3 className="question">
-        {question}
-      </h3>
-
-      <p className="answer">
+      <p className={`answer ${questionCardOpen ? "" : "hidden"}`}>
         {answer}
       </p>
 
+      <span onClick={() => setQuestionCardOpen(!questionCardOpen)}>
+        {questionCardOpen ? (
+          <FaChevronUp className="icon" />
+        ) : (
+          <FaChevronDown className="icon" />
+        )}
+      </span>
     </article>
   );
 };

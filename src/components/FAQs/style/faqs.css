@@ -77,7 +77,17 @@
   margin-bottom: 1rem;
 
   transition: 0.3s ease;
+
+  position: relative;
 }
+
+.faq-cards .card span {
+  position: absolute;
+  top: 2rem;
+  right: 4rem;
+}
+
+
 
 .faq-cards .card:hover {
   transform: translateY(-3px);
@@ -96,6 +106,16 @@
   font-size: 1.05rem;
 }
 
+.hidden {
+  display: none;
+}
+
+.faq-cards .icon {
+  width: 18px;
+  height: 18px;
+  color: var(--text-color);
+  transition: 0.3s ease;
+}
 /* ==========================================
    CONTACT CARD
 ========================================== */

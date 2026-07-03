@@ -3,6 +3,7 @@ import { Routes, Route } from "react-router-dom";
 import { Toaster } from "sonner";
 import MainLayout from "./layout/MainLayout";
 import LoadingSpinner from "./components/LoadingSpinner";
+import ScrollToTop from "./components/ScrollToTop";
 
 // Lazy pages
 const HomePage = lazy(() => import("./pages/HomePage"));
@@ -26,9 +27,10 @@ const Loadable = (Component) => (
 function App() {
   return (
     <>
+      <ScrollToTop />
       {/* Global toast system */}
       <Toaster richColors position="top-right" />
-
+      
       <Routes>
         <Route element={<MainLayout />}>
           <Route path="/" element={Loadable(HomePage)} />
